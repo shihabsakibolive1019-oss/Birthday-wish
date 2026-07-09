@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Official Birthday, my Mariya ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#18092c,#3c1361,#6a0572);
+    color:white;
+    min-height:100vh;
+    overflow:hidden;
+}
+
+.screen{
+    position:absolute;
+    inset:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:25px;
+    opacity:0;
+    visibility:hidden;
+    transition:all .8s ease;
+}
+
+.screen.active{
+    opacity:1;
+    visibility:visible;
+}
+
+.card{
+    width:min(95%,800px);
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:25px;
+    padding:35px;
+    box-shadow:0 0 30px rgba(255,255,255,.08);
+    max-height:85vh;
+    overflow:auto;
+}
+
+h1{
+    font-family:'Dancing Script',cursive;
+    font-size:4rem;
+    margin-bottom:15px;
+    color:#ffd6ff;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#ffd6ff;
+}
+
+.moon{
+    font-size:4rem;
+    margin-bottom:10px;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px white;
+    }
+    to{
+        text-shadow:0 0 30px #ffb3ff,
+                    0 0 60px #ffb3ff;
+    }
+}
+
+.btn{
+    margin-top:25px;
+    border:none;
+    padding:14px 28px;
+    border-radius:40px;
+    cursor:pointer;
+    font-size:1rem;
+    font-weight:600;
+    background:#ffb3ff;
+    color:#3a004d;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+}
+
+.poem{
+    white-space:pre-line;
+    line-height:2;
+}
+
+.letter{
+    line-height:2;
+    text-align:left;
+}
+
+.signature{
+    margin-top:25px;
+    font-style:italic;
+}
+
+.final-message{
+    font-size:1.2rem;
+    line-height:2;
+}
+
+.heart{
+    position:fixed;
+    bottom:-20px;
+    font-size:20px;
+    animation:floatHeart linear forwards;
+    pointer-events:none;
+}
+
+@keyframes floatHeart{
+    to{
+        transform:translateY(-110vh);
+        opacity:0;
+    }
+}
+
+.star{
+    position:fixed;
+    color:white;
+    opacity:.6;
+    animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+    from{opacity:.2;}
+    to{opacity:1;}
+}
+
+@media(max-width:768px){
+
+h1{
+    font-size:2.8rem;
+}
+
+.card{
+    padding:22px;
+}
+
+.poem,
+.letter{
+    font-size:.95rem;
+}
+}
+</style>
+</head>
+<body>
+
+<!-- Romantic Birthday Music -->
+<audio id="bgMusic" loop>
+    <!-- Replace with your music file -->
+    <source src="birthday-romantic.mp3" type="audio/mpeg">
+</audio>
+
+<!-- SCREEN 1 -->
+<section class="screen active" id="page1">
+
+    <div class="card">
+
+        <div class="moon">🌙</div>
+
+        <h1>Happy Official Birthday,<br>my Mariya ❤️</h1>
+
+        <p style="line-height:2;">
+            Though the world may not celebrate this day,<br>
+            I do.<br><br>
+
+            Because every day that belongs to you<br>
+            is special to me.
+        </p>
+
+        <button class="btn" onclick="showPage(2)">
+            Open My Wish ❤️
+        </button>
+
+    </div>
+
+</section>
+
+<!-- SCREEN 2 -->
+<section class="screen" id="page2">
+
+    <div class="card">
+
+        <h2>💌 Birthday Letter</h2>
+
+        <div class="letter">
+
+            My Dearest Mariya,<br><br>
+
+            Happy Birthday, my Moon. 💜<br><br>
+
+            I know most people may not celebrate this birthday of yours, but I do—because every day that belongs to you is special to me.<br><br>
+
+            Thank you for filling my life with happiness, peace and love. You have made my world more beautiful than I ever imagined. Your magical smile is one of my favorite things in this universe and I hope it never fades.<br><br>
+
+            On your special day, I wish you endless happiness, success, good health and every beautiful thing your heart desires.<br><br>
+
+            Keep smiling, my Queen. The world is brighter when you do.<br><br>
+
+            I love you today, tomorrow and forever.
+
+            <div class="signature">
+                With all my love,<br>
+                Your Abnormal 🌙❤️
+            </div>
+
+        </div>
+
+        <button class="btn" onclick="showPage(3)">
+            Read Your Birthday Poem 🌙
+        </button>
+
+    </div>
+
+</section>
+
+<!-- SCREEN 3 -->
+<section class="screen" id="page3">
+
+    <div class="card">
+
+        <h2>🌙 Your Day, My Celebration</h2>
+
+        <div class="poem">
+
+Though others wait for September's sky,
+And let this gentle date pass by,
+My heart could never do the same.....
+For July 10 still bears your name.
+
+So happy birthday, my precious Moon,
+The melody behind my every tune.
+May your magical smile forever stay,
+Lighting my world in its beautiful way.
+
+I wish you joy in endless streams,
+A life adorned with all your dreams.
+And if the world forgets today,
+My love never will......not for a day.
+
+For every date that belongs to you
+Becomes a day my heart holds true.
+
+Happy Birthday, my Queen, my Heaven above.....
+Today, as always, you are celebrated with love. 🌙💜
+
+        </div>
+
+        <button class="btn" onclick="celebrate()">
+            Celebrate With Love 💜
+        </button>
+
+    </div>
+
+</section>
+
+<!-- SCREEN 4 -->
+<section class="screen" id="page4">
+
+    <div class="card">
+
+        <div class="moon">🌙</div>
+
+        <h1>Happy Official Birthday,<br>Mariya ❤️</h1>
+
+        <div class="final-message">
+
+            🎉 Happy Official Birthday, Mariya 🎉<br><br>
+
+            May your smile always shine brighter<br>
+            than the moonlight that fills my nights.<br><br>
+
+            Forever celebrated.<br>
+            Forever cherished.<br>
+            Forever loved. ❤️<br><br>
+
+            — Your Abnormal 🌙
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script>
+
+function showPage(page){
+
+    document.querySelectorAll('.screen').forEach(screen=>{
+        screen.classList.remove('active');
+    });
+
+    document.getElementById('page'+page).classList.add('active');
+
+    document.getElementById('bgMusic').play().catch(()=>{});
+}
+
+function celebrate(){
+
+    showPage(4);
+
+    const duration = 10000;
+    const end = Date.now() + duration;
+
+    (function frame(){
+
+        confetti({
+            particleCount:4,
+            angle:60,
+            spread:80,
+            origin:{x:0}
+        });
+
+        confetti({
+            particleCount:4,
+            angle:120,
+            spread:80,
+            origin:{x:1}
+        });
+
+        if(Date.now() < end){
+            requestAnimationFrame(frame);
+        }
+
+    })();
+
+    confetti({
+        particleCount:250,
+        spread:180,
+        origin:{y:0.6}
+    });
+
+}
+
+function createHeart(){
+
+    const heart=document.createElement('div');
+
+    heart.className='heart';
+
+    const icons=['❤️','💜','✨','🌙'];
+
+    heart.innerHTML=icons[Math.floor(Math.random()*icons.length)];
+
+    heart.style.left=Math.random()*100+'vw';
+
+    heart.style.fontSize=(15+Math.random()*25)+'px';
+
+    heart.style.animationDuration=(5+Math.random()*5)+'s';
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },10000);
+}
+
+setInterval(createHeart,600);
+
+for(let i=0;i<40;i++){
+
+    const star=document.createElement('div');
+
+    star.className='star';
+
+    star.innerHTML='✦';
+
+    star.style.left=Math.random()*100+'vw';
+    star.style.top=Math.random()*100+'vh';
+    star.style.fontSize=(8+Math.random()*12)+'px';
+    star.style.animationDelay=Math.random()*2+'s';
+
+    document.body.appendChild(star);
+}
+
+</script>
+
+</body>
+</html>
